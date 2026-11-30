@@ -1,4 +1,4 @@
-# PC-8801 Rogue
+# Rogue88n_C2 — PC-8801 Rogue CloneII
 
 日本語: [README.md](README.md)
 
@@ -50,21 +50,21 @@ For detailed instructions, see [MANUAL.md](MANUAL.md)
 
 Press `?` in game for the full list. Main keys:
 
-| Key | Action |
-|---|---|
-| `h j k l` / `y u b n` | Move (cursor keys and numeric keypad also work) |
-| Shift / Ctrl + move | Run (Ctrl = careful run) |
-| `.` / keypad `5` | Rest |
-| `0-9` + command | Count prefix (searching, resting, etc.) |
-| `>` / `<` | Go down / up stairs (the Amulet is required to ascend) |
-| `i` / `I` | Inventory list / single-item display |
-| `d` / `t` / `z` | Drop / throw / zap a wand |
-| `q` / `r` / `e` | Quaff / read / eat |
-| `w` / `W` / `T` | Wield weapon / wear armor / take off armor |
-| `P` / `R` | Put on / remove a ring |
-| `s` / `^` | Search / identify a trap |
-| `f` / `F` | Fight / fight until death |
-| `S` / `Q` | Save and quit / quit |
+| Key                   | Action                                                 |
+| --------------------- | ------------------------------------------------------ |
+| `h j k l` / `y u b n` | Move (cursor keys and numeric keypad also work)        |
+| Shift / Ctrl + move   | Run (Ctrl = careful run)                               |
+| `.` / keypad `5`      | Rest                                                   |
+| `0-9` + command       | Count prefix (searching, resting, etc.)                |
+| `>` / `<`             | Go down / up stairs (the Amulet is required to ascend) |
+| `i` / `I`             | Inventory list / single-item display                   |
+| `d` / `t` / `z`       | Drop / throw / zap a wand                              |
+| `q` / `r` / `e`       | Quaff / read / eat                                     |
+| `w` / `W` / `T`       | Wield weapon / wear armor / take off armor             |
+| `P` / `R`             | Put on / remove a ring                                 |
+| `s` / `^`             | Search / identify a trap                               |
+| `f` / `F`             | Fight / fight until death                              |
+| `S` / `Q`             | Save and quit / quit                                   |
 
 ## License
 
