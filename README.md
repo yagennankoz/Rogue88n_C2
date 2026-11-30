@@ -1,4 +1,4 @@
-#  Rogue88n_C2 — PC-8801版 Rogue CloneII
+# Rogue88n_C2 — PC-8801版 Rogue CloneII
 
 English: [README.en.md](README.en.md)
 
