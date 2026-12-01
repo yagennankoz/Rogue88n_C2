@@ -68,9 +68,11 @@ Press `?` in game for the full list. Main keys:
 
 ## License
 
-`LICENSE` reproduces the rogueclone2s license text unchanged, and
-this program is distributed under the same terms. The lineage and the
-original authors' notices are collected in `THIRD_PARTY_NOTICES`.
+`LICENSE` contains the license for this program (Rogue88n_C2),
+followed by the rogueclone2s license text reproduced unchanged. This
+program is distributed under the same terms as rogueclone2s. The
+lineage and the original authors' notices are collected in
+`THIRD_PARTY_NOTICES`.
 
 To satisfy condition (2) of the license ("all documents must be
 included"), the complete rogueclone2s documentation set (README,

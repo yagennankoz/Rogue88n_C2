@@ -1,0 +1,88 @@
+　使用許諾書（LICENSE）　Rogue88n_C2
+
+Rogue88n_C2 は、rogueclone2s をもとに NEC PC-8801 へ移植したプログラムです。
+ライセンスの条件は、rogueclone2s の使用許諾書に準拠します。rogueclone2s の
+使用許諾書は、この前書きの後に原文のまま収録しています。
+
+-----
+Rogue88n_C2 はソースまたは実行ファイル（ディスクイメージを含む）とも、誰でも
+利用・改変・再配布することができます。
+
+各種ネットへの転載・有償配布などは、以下の 3つの条件をみたす限り、著作権保有者
+への問い合わせなしに自由に行っていただいて結構です。
+(1) 利益を目的として販売しないこと
+(2) すべてのドキュメントを付属させること
+(3) 配布したソースまたは実行ファイルの利用・改変・再配布にさらに制限を加えない
+    こと
+
+ただし、Rogue88n_C2 は PDS ではありません。PC-8801 への移植にあたって新たに
+作成・変更した部分について、著作人格権は私(YagenNankoz（ナンコツ）)が所有しま
+すが、将来にわたりこれを行使しないことを表明します。私は著作財産権を放棄します。
+これにより著作財産権は、rogueclone2s の使用許諾書のとおり太田純さんが権利を有
+します。
+
+それ以外の部分の権利と条件は、以下に収録した rogueclone2s の使用許諾書と、
+THIRD_PARTY_NOTICES に記載した原作者の注記に従います。
+
+-----
+English summary (the Japanese text above takes precedence)
+
+Rogue88n_C2 is a port of rogueclone2s to the NEC PC-8801.
+
+Anyone may use, modify and redistribute this program, in source or
+binary form (including disk images), without asking the copyright
+holder, provided that:
+  (1) it is not sold for profit,
+  (2) all documents are included, and
+  (3) no further restrictions are placed on the use, modification or
+      redistribution of the distributed source or binaries.
+
+Rogue88n_C2 is not in the public domain. For the parts newly written
+or changed for the PC-8801 port, YagenNankoz holds the author's moral
+rights but declares that they will never be exercised, and waives the
+economic rights, which are therefore held by Junn Ohta as stated in the
+rogueclone2s license. All other parts are governed by the rogueclone2s
+license reproduced below and by the original notices in
+THIRD_PARTY_NOTICES.
+
+==============================================================================
+以下は rogueclone2s の使用許諾書（原文のまま）
+The rogueclone2s license (reproduced unchanged)
+==============================================================================
+
+　使用許諾書（LICENSE）
+
+ライセンスの条件は、このプログラムの元となった「データ分離版ローグ・クローンII
+」と、そのプログラムの元になった「ローグ・クローン２　日本語版１．３」に準拠し
+ます。
+
+以下はその準拠したライセンスをこのプログラム用に修正したものです。
+
+-----
+rogueclone2sはソースまたは実行ファイルとも、誰でも利用・改変・再配布することが
+できます。
+
+各種ネットへの転載・有償配布などは、以下の 3つ条件をみたす限り、著作権保有者へ
+の問い合わせなしに自由に行っていただいて結構です。
+(1) 利益を目的として販売しないこと
+(2) すべてのドキュメントを付属させること
+(3) 配布したソースまたは実行ファイルの利用・改変・再配布にさらに制限を加えない
+    こと
+
+ただし、 rogueclone2s はPDS ではありません。オリジナルのローグ・クローン２から
+の変更部分について、著作人格権は、「ローグ・クローン２　日本語版１．３」作者の
+太田純さん、「データ分離版ローグ・クローンII」作者の伊藤康史さんと私(FUNABARA 
+Masao)が所有します。しかし私(FUNABARA Masao)は将来にわたりこれを行使しないこと
+を表明します。太田純さんと伊藤康史さんも著作人格権を行使しないことを表明してい
+ます。私は著作財産権を放棄します。これにより著作財産権は大田純さんが権利を有し
+ます。
+
+なお、オリジナルのローグ・クローン２は本来の意味の PDS であり、その原作者(Tim 
+Stothr)はプログラムのソースを配布するにあたり、
+(1)ソースプログラムの先頭にある注釈を取り除かないこと
+(2)ソース・プログラムを作成したのが原作者であることを明示すること
+(3)このソース・プログラムによって個人的利益を得ないこと
+を要求していますので、できるかぎりこの要求を満たすようにしてくださることを希望
+します。
+
+

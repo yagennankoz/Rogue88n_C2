@@ -68,9 +68,9 @@ NEC PC-8801 向けの Rogue Clone II 移植版です。ディスク版（allram�
 
 ## ライセンス
 
-`LICENSE` は rogueclone2s の使用許諾書を原文のまま収録したものです。
-本プログラムもこの条件に従って配布されます。系譜と原作者の注記は
-`THIRD_PARTY_NOTICES` にまとめています。
+`LICENSE` は、本プログラム（Rogue88n_C2）の使用許諾と、rogueclone2s の
+使用許諾書の原文をまとめたものです。本プログラムは rogueclone2s と同じ条件で
+配布されます。系譜と原作者の注記は `THIRD_PARTY_NOTICES` にまとめています。
 
 使用許諾書の条件 (2)「すべてのドキュメントを付属させること」に対応する
 ため、`rogueclone2s_docs/` に rogueclone2s のドキュメント一式

@@ -1,0 +1,54 @@
+Third-party notices
+===================
+
+This program is a port of Rogue Clone II to the NEC PC-8801.
+The game rules, numbers and messages are those of Rogue Clone II,
+taken from the rogueclone2s sources.
+
+Lineage
+-------
+
+    Rogue Clone                     Timothy Stoehr
+    Rogue Clone II, Japanese 1.3    Junn Ohta （太田純）
+    Rogue Clone II, data-separated  Ito Yasufumi （伊藤康史）
+    rogueclone2s                    FUNABARA Masao
+    PC-8801 port (this program)     YagenNankoz （ナンコツ）
+
+Original notice
+---------------
+
+The original Rogue Clone source carries the following notice,
+reproduced here unchanged as its author requested:
+
+    This source herein may be modified and/or distributed by anybody who
+    so desires, with the following restrictions:
+       1.)  No portion of this notice shall be removed.
+       2.)  Credit shall not be taken for the creation of this source.
+       3.)  This code is not to be traded, sold, or used for personal
+            gain or profit.
+
+License
+-------
+
+The license terms for this program follow those of rogueclone2s
+and the Japanese Rogue Clone II; see the file LICENSE. In short,
+use, modification and redistribution are free of charge as long as:
+
+    (1) it is not sold for profit,
+    (2) all documents are included, and
+    (3) no further restrictions are placed on the use, modification
+        or redistribution of the distributed source or binaries.
+
+z88dk
+-----
+
+This program is built with z88dk (sccz80), and parts of its runtime
+library (the PC-8801 startup code, string and memory functions, and
+arithmetic helpers) are linked into the binary. z88dk itself is not
+redistributed. z88dk is distributed under the Clarified Artistic
+License; under paragraph 6 of that license, distributing a binary
+image produced by linking these library files is not a distribution
+of z88dk itself, and the restrictions of paragraphs 3 and 4 (such as
+including the source) do not apply.
+
+    z88dk: https://www.z88dk.org/
