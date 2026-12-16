@@ -18,9 +18,10 @@ For detailed instructions, see [MANUAL.md](MANUAL.md)
 
 - A disk image for the PC-8801 series (all-RAM configuration).
   Set it in a drive of a real machine or an emulator and boot.
-- At startup you are asked for a name; entering it starts the game.
-  If a previous save exists on the disk, you are offered to
-  restore it at boot.
+- At startup the game shows `Rogue Clone II PC-88 -- loading...`
+  while it loads, then asks for a name; entering it starts the
+  game. If a previous save exists on the disk, you are offered
+  to restore it before the name entry.
 - Save data and the Top Ten scoreboard are stored on dedicated
   tracks inside the disk image.
 
